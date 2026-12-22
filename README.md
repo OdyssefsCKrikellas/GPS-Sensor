@@ -3,14 +3,14 @@
 # GPSSensor Driver (Arduino Uno + NEO-6M)
 
 ## Overview
-Object-oriented, non-blocking C++ driver for the **u-blox NEO-6M** GPS module.  
-Designed with `Stream&` dependency injection so it is decoupled from any specific serial interface and easily portable to other MCUs (e.g., HardwareSerial / STM32 for Formula Student applications).
+Object-oriented, non-blocking C++ driver for the **NEO-6M** GPS module.  
+Designed with `Stream&` dependency injection so it is decoupled from any specific serial interface and easily portable to other MCUs.
 
 ## Project Structure
 - `GPS/GPSSensor.h` — Class declarations (`GPSSensor` & `RTCData`)
 - `GPS/GPSSensor.cpp` — Driver implementation (non-blocking `update()` and getters)
 - `GPS/GPS.ino` — Example test sketch with non-blocking `millis()` output
-- `wiring_diagram.jpg` — Breadboard & voltage divider schematic
+- `gps.png` — Breadboard & voltage divider schematic
 
 ## Dependencies (Arduino Library Manager)
 - **TinyGPSPlus** (by Mikal Hart)
@@ -35,7 +35,7 @@ Designed with `Stream&` dependency injection so it is decoupled from any specifi
 
 ## Sample Output
 ```text
-Fix: YES | Sats: 8 | CordX: 38.021968 | CordY: 23.831237 | Speed: 0.02 km/h (0.01 m/s) | UTC: 21/12/2026 15:54:06
-Fix: YES | Sats: 8 | CordX: 38.021965 | CordY: 23.831235 | Speed: 0.00 km/h (0.00 m/s) | UTC: 21/12/2026 15:54:11
-Fix: YES | Sats: 8 | CordX: 38.021961 | CordY: 23.831232 | Speed: 0.00 km/h (0.00 m/s) | UTC: 21/12/2026 15:54:17
+Fix: YES | Sats: 8 | CordX: xx.xxxxxx | CordY: xx.xxxxxx | Speed: 0.02 km/h (0.01 m/s) | UTC: 21/12/2026 15:54:06
+Fix: YES | Sats: 8 | CordX: xx.xxxxxx | CordY: xx.xxxxxx | Speed: 0.00 km/h (0.00 m/s) | UTC: 21/12/2026 15:54:11
+Fix: YES | Sats: 8 | CordX: xx.xxxxxx | CordY: xx.xxxxxx | Speed: 0.00 km/h (0.00 m/s) | UTC: 21/12/2026 15:54:17
 ```
