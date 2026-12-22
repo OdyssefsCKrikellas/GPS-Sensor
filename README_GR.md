@@ -3,14 +3,14 @@
 # GPSSensor Driver (Arduino Uno + NEO-6M)
 
 ## Επισκόπηση
-Αντικειμενοστρεφής, non-blocking C++ driver για το GPS module **u-blox NEO-6M**.  
-Σχεδιασμένος με `Stream&` dependency injection ώστε να μην εξαρτάται από συγκεκριμένη σειριακή θύρα και να μεταφέρεται εύκολα σε άλλους μικροελεγκτές (π.χ. HardwareSerial / STM32 για χρήση σε Formula Student).
+Αντικειμενοστρεφής, non-blocking C++ driver για το GPS module **NEO-6M**.  
+Σχεδιασμένος με `Stream&` dependency injection ώστε να μην εξαρτάται από συγκεκριμένη σειριακή θύρα και να μεταφέρεται εύκολα σε άλλους μικροελεγκτές.
 
 ## Δομή Αρχείων
 - `GPS/GPSSensor.h` — Δηλώσεις κλάσεων (`GPSSensor` & `RTCData`)
 - `GPS/GPSSensor.cpp` — Υλοποίηση του driver (non-blocking `update()` και getters)
 - `GPS/GPS.ino` — Δοκιμαστικό sketch με non-blocking εκτύπωση μέσω `millis()`
-- `wiring_diagram.jpg` — Διάγραμμα συνδεσμολογίας breadboard & διαιρέτη τάσης
+- `gps.png` — Διάγραμμα συνδεσμολογίας breadboard & διαιρέτη τάσης
 
 ## Απαιτούμενες Βιβλιοθήκες (Arduino Library Manager)
 - **TinyGPSPlus** (by Mikal Hart)
@@ -35,7 +35,7 @@
 
 ## Ενδεικτικό Output
 ```text
-Fix: YES | Sats: 8 | CordX: 38.021968 | CordY: 23.831237 | Speed: 0.02 km/h (0.01 m/s) | UTC: 21/12/2026 15:54:06
-Fix: YES | Sats: 8 | CordX: 38.021965 | CordY: 23.831235 | Speed: 0.00 km/h (0.00 m/s) | UTC: 21/12/2026 15:54:11
-Fix: YES | Sats: 8 | CordX: 38.021961 | CordY: 23.831232 | Speed: 0.00 km/h (0.00 m/s) | UTC: 21/12/2026 15:54:17
+Fix: YES | Sats: 8 | CordX: xx.xxxxxxx | CordY: xx.xxxxxxx | Speed: 0.02 km/h (0.01 m/s) | UTC: 21/12/2026 15:54:06
+Fix: YES | Sats: 8 | CordX: xx.xxxxxxx | CordY: xx.xxxxxxx | Speed: 0.00 km/h (0.00 m/s) | UTC: 21/12/2026 15:54:11
+Fix: YES | Sats: 8 | CordX: xx.xxxxxxx | CordY: xx.xxxxxxx | Speed: 0.00 km/h (0.00 m/s) | UTC: 21/12/2026 15:54:17
 ```
